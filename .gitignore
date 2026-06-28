@@ -1,0 +1,59 @@
+# Android / Gradle
+**/build/
+**/.gradle/
+**/.idea/
+*.iml
+local.properties
+gradle.properties
+!gradle/wrapper/gradle-wrapper.properties
+
+# Android signing & certificates
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+*.cer
+*.cert
+
+# Android assets that should not be committed
+Android/app/src/main/assets/apns_cert.p12
+
+# iOS
+**/build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+iOS/.swiftpm/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS / OS
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backups & archives
+*.tar.gz
+*.zip
+*.7z
+*.rar
+
+# Logs & temp files
+*.log
+*.tmp
+*.temp
+*.hprof
+
+# Sensitive placeholders (should be configured via env)
+temp_cert.pem
+temp.crt
+
+# Node / Server (if present)
+node_modules/
+package-lock.json
+yarn.lock
